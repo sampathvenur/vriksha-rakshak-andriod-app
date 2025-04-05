@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "239571581320",
+    "project_id": "vriksha-rakshak",
+    "storage_bucket": "vriksha-rakshak.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:239571581320:android:51fb7f8f863c28d92d223d",
+        "android_client_info": {
+          "package_name": "co.median.android.zjmxyw"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBUJRlbxcZDEyMsqQZnN8XvlG4abbUh_tk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
